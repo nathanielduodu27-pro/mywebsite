@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+       <title>My First Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>Designed using HTML, CSS & Notepad</p>
+    </header>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>Hello! My name is <b>[Your Name]</b>. I am learning how to design websites using HTML and CSS.</p>
+    </section>
+
+    <section class="contact">
+        <h2>Contact</h2>
+        <p>Email me at: <b>yourname@example.com</b></p>
+    </section>
+
+    <footer>
+        <p>© 2025 My First Website</p>
+    </footer>
+
+</body>
+</html>
